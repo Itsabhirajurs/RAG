@@ -1,0 +1,15 @@
+CHANAKYA UNIVERSITY - MSc DATA SCIENCE & AI/ML
+Module: Advanced Unsupervised Learning & Pattern Mining (MSc-DS-501)
+
+1. ALGORITHMIC COMPLEXITY OF ASSOCIATION RULES
+The Apriori Algorithm relies on the "Apriori Principle" to reduce computational complexity: "If an itemset is frequent, then all of its subsets must also be frequent." Conversely, if a subset is infrequent, its superset cannot be frequent. 
+- Evaluation Metric Note: While Support and Confidence are standard, "Lift" is crucial for MSc students to implement. Lift measures the ratio of the observed support to that expected if X and Y were independent. A Lift value greater than 1 indicates a strong positive association.
+
+2. ADVANCED CLUSTERING ALGORITHMS
+- K-Means Optimization: K-Means is sensitive to initial centroid selection and outliers. Students must implement techniques like K-Means++ for smarter initialization. The "Elbow Method" using Within-Cluster Sum of Squares (WCSS) is the standard for determining the optimal 'K'.
+- Density-Based Clustering (DBSCAN): Unlike K-Means, DBSCAN does not require specifying the number of clusters beforehand and can find arbitrarily shaped clusters. It relies on two parameters: 'eps' (radius of the neighborhood) and 'minPts' (minimum data points within that radius to form a dense region). 
+
+3. ANOMALY DETECTION STRATEGIES
+Anomalies (outliers) can be categorized as Point anomalies, Contextual anomalies, or Collective anomalies.
+- Proximity-Based Approaches: Assumes anomalies are data points distant from most other points. K-Nearest Neighbors (KNN) distance can be used as an anomaly score.
+- Density-Based Approaches: Local Outlier Factor (LOF) compares the local density of a point to the local densities of its neighbors. A point in a significantly sparser region than its neighbors is flagged as an anomaly.

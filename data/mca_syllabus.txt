@@ -1,0 +1,15 @@
+CHANAKYA UNIVERSITY - DEPARTMENT OF COMPUTER APPLICATIONS
+Master of Computer Applications (MCA)
+Course: Data Mining and Knowledge Discovery (MCA-305)
+
+WEEK 1: Introduction to Data Mining (KDD Process)
+This week introduces Data Mining as a core step in the Knowledge Discovery in Databases (KDD) process. Students will learn the difference between operational databases and data warehouses. Key exam topics include the definitions of Predictive tasks (Classification, Regression) versus Descriptive tasks (Clustering, Association Rule Mining). 
+
+WEEK 2: Association Rule Mining and Market Basket Analysis
+Students will explore how retailers use historical purchasing data to find item relationships. The primary focus is Market Basket Analysis. You must understand how to calculate 'Support' (how frequently an itemset appears) and 'Confidence' (the likelihood of item Y being purchased when item X is purchased). The exam will require you to manually calculate these metrics from a small dataset table.
+
+WEEK 3: Introduction to Clustering
+Unlike classification, clustering is an unsupervised learning technique. The syllabus covers the basic intuition behind grouping data points based on similarity metrics (like Euclidean distance). Students will learn the difference between Partitional clustering (creating distinct, non-overlapping groups) and Hierarchical clustering (creating a tree of clusters called a dendrogram).
+
+WEEK 4: Anomaly and Outlier Detection
+The final week covers finding data objects that do not comply with the general behavior of the data. Students will learn the practical applications of anomaly detection, such as credit card fraud detection, network intrusion detection, and medical diagnostics.
